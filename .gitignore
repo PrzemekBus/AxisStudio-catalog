@@ -1,0 +1,22 @@
+# Sekrety i dane uwierzytelniające
+.env
+.env.*
+!.env.example
+db/wallet/*
+!db/wallet/README.md
+
+# Systemowe
+.DS_Store
+Thumbs.db
+*.log
+
+# Zależności (jeśli pojawi się backend Node/Python)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Edytory / IDE
+.vscode/
+.idea/
